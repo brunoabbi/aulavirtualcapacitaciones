@@ -1,0 +1,124 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    background-color: #0d6efd;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.sidebar {
+    background-color: #343a40;
+    min-height: calc(100vh - 56px);
+    padding: 0;
+}
+
+.sidebar .list-group-item {
+    background-color: transparent;
+    border: none;
+    color: #adb5bd;
+    border-radius: 0;
+    padding: 1rem 1.25rem;
+}
+
+.sidebar .list-group-item:hover,
+.sidebar .list-group-item.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.main-content {
+    padding: 2rem;
+}
+
+/* Tarjetas de estadísticas */
+.card.bg-primary,
+.card.bg-success,
+.card.bg-info {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Tablas */
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.75em;
+    padding: 0.5em 0.75em;
+}
+
+/* Botones */
+.btn {
+    border-radius: 6px;
+}
+
+/* Cards de cursos */
+.card-curso {
+    transition: transform 0.2s;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-curso:hover {
+    transform: translateY(-5px);
+}
+
+.card-curso .card-img-top {
+    height: 160px;
+    object-fit: cover;
+}
+
+/* Paginación */
+.pagination .page-link {
+    border-radius: 6px;
+    margin: 0 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+    .alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.fa-check-circle {
+    color: #28a745;
+    font-size: 1.2rem;
+}
+
+.fa-exclamation-circle {
+    color: #dc3545;
+    font-size: 1.2rem;
+}
+    
+}
